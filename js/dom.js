@@ -10,7 +10,7 @@ const ICONS = {
   phone: '<path d="M7 3.5h2.5l1.4 4-2 1.3a13 13 0 0 0 6.3 6.3l1.3-2 4 1.4V17a2 2 0 0 1-2.2 2A16 16 0 0 1 5 5.7 2 2 0 0 1 7 3.5Z"/>',
   whatsapp: '<path d="M4 20l1.3-3.7A8 8 0 1 1 8 19l-4 1Z"/><path d="M9 8.5c.5 3 2.5 5 5.5 5.5"/>',
   mail: '<rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7 8 6 8-6"/>',
-  settings: '<circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>',
+  settings: '<path d="M4 7h16M4 17h16M9 4v6M15 14v6"/>',
   tick: '<path d="m5 12.5 4.2 4.2L19 7"/>',
   lock: '<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>',
   trash: '<path d="M4 7h16M9 3.5h6L16 7H8l1-3.5ZM7 7l1 14h8l1-14M10 11v6M14 11v6"/>',

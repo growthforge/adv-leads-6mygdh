@@ -1,5 +1,5 @@
 const SHELL_PREFIX = 'atelier-leads-shell-';
-const SHELL_CACHE = `${SHELL_PREFIX}v1`;
+const SHELL_CACHE = `${SHELL_PREFIX}v2`;
 const DATA_CACHE = 'atelier-leads-encrypted-data-v1';
 const FONT_CACHE = 'atelier-leads-fonts-v1';
 const FONT_HOSTS = new Set(['fonts.googleapis.com', 'fonts.gstatic.com']);
@@ -18,7 +18,7 @@ const shellUrls = shellPaths.map((path) => new URL(path, scopeUrl).href);
 const shellSet = new Set(shellUrls);
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(SHELL_CACHE).then((cache) => cache.addAll(shellUrls)));
+  event.waitUntil(caches.open(SHELL_CACHE).then((cache) => cache.addAll(shellUrls)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {

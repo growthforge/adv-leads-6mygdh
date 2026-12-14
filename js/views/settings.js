@@ -2,7 +2,6 @@ import { el, iconButton, svgIcon } from '../dom.js';
 
 export function mountSettings(dialog, { onLock, onClear, onInstall }) {
   const panel = el('div', { className: 'sheet-panel' });
-  const handle = el('div', { className: 'sheet-handle', attrs: { 'aria-hidden': 'true' } });
   const headingRow = el('div', { className: 'sheet-heading-row' });
   const close = iconButton('Close settings', 'close', () => dialog.close(), 'icon-button close-settings');
   headingRow.append(el('h2', { text: 'Settings', attrs: { id: 'settings-title' } }), close);
@@ -26,7 +25,7 @@ export function mountSettings(dialog, { onLock, onClear, onInstall }) {
   const confirm = el('button', { className: 'button button-primary confirm-clear', text: 'Clear everything', attrs: { type: 'button' } });
   confirmActions.append(cancel, confirm);
   confirmation.append(confirmActions);
-  panel.append(handle, headingRow, main, confirmation);
+  panel.append(headingRow, main, confirmation);
   dialog.replaceChildren(panel);
 
   lock.addEventListener('click', () => { dialog.close(); onLock(); });

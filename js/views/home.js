@@ -12,8 +12,7 @@ function leadRow(lead, followUp, onLead) {
   open.append(
     nameLine,
     el('span', { className: 'lead-ask', text: lead.ask }),
-    el('span', { className: 'lead-meta', text: contact }),
-    svgIcon('chevron', 'lead-chevron')
+    el('span', { className: 'lead-meta', text: contact })
   );
   open.addEventListener('click', () => onLead(lead.id));
   row.append(open);

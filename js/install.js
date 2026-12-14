@@ -42,7 +42,6 @@ function showIosSheet(targetWindow, storage, onIosHint) {
   }
   hint = el('dialog', { className: 'sheet install-hint', attrs: { 'aria-labelledby': 'install-hint-title' } });
   const panel = el('div', { className: 'sheet-panel' }, [
-    el('div', { className: 'sheet-handle', attrs: { 'aria-hidden': 'true' } }),
     el('h2', { text: 'Keep Atelier Leads close', attrs: { id: 'install-hint-title' } }),
     el('p', { className: 'install-hint-main', text: 'Tap Share, then Add to Home Screen' }),
     el('p', { className: 'install-hint-detail', text: 'You may need to tap Page Menu first. On newer iOS versions, leave Open as Web App turned on.' })
